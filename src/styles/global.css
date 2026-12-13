@@ -106,16 +106,23 @@ p {
 
 .footer {
     margin-top: 4rem;
+    width: 100%;
+    padding: 0 25px;
     display: flex;
-    flex-direction: row;
+    flex-direction:column;
+    gap: 1rem;
+    text-align: center;
     align-items: center;
-    justify-content: space-around;
 }
 
 .links {
-    list-style-type: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
     display: flex;
-    justify-content: left;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 16px;
 }
 
@@ -128,12 +135,32 @@ p {
     padding: 10px 20px;
     border-radius: 8px;
     color: #ff4949;
-    transition: 300ms ease;
+    transition: background-color 250ms ease, color 250ms ease;
 }
 
 .links li:hover {
     background-color: #ff4949;
     color: #ffffff;
+}
+
+.card.adkal {
+    --card-glow: rgba(0, 0, 0, 0.35);
+    --card-overlay: linear-gradient(180deg,rgba(101, 32, 32, 0.05) 40%, rgba(71, 70, 70, 0.72) 100%);
+}
+
+.card.timedle {
+    --card-glow: rgba(0, 0, 0, 0.35);
+    --card-overlay: linear-gradient(180deg,rgba(154, 154, 154, 0.089) 40%, rgba(53, 52, 52, 0.753) 100%);
+}
+
+.card.blam {
+    --card-glow: rgba(0, 0, 0, 0.35);
+    --card-overlay: linear-gradient(180deg,rgba(238, 238, 238, 0.089) 30%, rgba(53, 52, 52, 0.775) 100%);
+}
+
+.card.jhandiburja {
+    --card-glow: rgba(0, 0, 0, 0.35);
+    --card-overlay: linear-gradient(180deg,rgba(193, 191, 191, 0.045) 40%, rgba(53, 52, 52, 0.711) 100%);
 }
 
 @media (max-width: 840px) {
@@ -151,5 +178,24 @@ p {
         grid-template-columns: minmax(0,1fr);
         padding: 0 8px;
         perspective: 3000px;
+    }
+
+    .footer {
+        margin-top: 3rem;
+        padding: 0 8px;
+    }
+
+    .links {
+        gap: 8px;
+    }
+
+    .links a {
+        flex: 1 1 calc(50% - 8px);
+        max-width: 100px;
+    }
+
+    .links li {
+        width: 100%;
+        padding: 10px 12px;
     }
 }
