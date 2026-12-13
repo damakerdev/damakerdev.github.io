@@ -2,7 +2,8 @@
 import '../styles/global.css';
 import TopPart from '../components/TopPart';
 import Footer from '../components/Footer';
-import GameCard from '../components/GameCard';
+// import GameCard from '../components/GameCard';
+import GameGrid from '../components/GameGrid';
 import { Font } from 'astro:assets';
 import games from '../content/games.json';
 ---
@@ -19,7 +20,7 @@ import games from '../content/games.json';
 	</head>
 	<body>
 		<TopPart client:load />
-		<div class="container">
+		<!-- <div class="container">
 			{
 				games.map((game)=>(
 						// <a href={data.link} target="_blank" class={`card ${id}`}>
@@ -29,7 +30,8 @@ import games from '../content/games.json';
 						<GameCard client:load game={game} />
 				))
 			}
-		</div>
+		</div> -->
+		<GameGrid client:load games={games}/>
 		<Footer />
 	</body>
 </html>

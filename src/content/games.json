@@ -5,9 +5,8 @@
         "description": "Word guessing and charades party game!",
         "link": "https://damekstudios.com/download-adkalbaji",
         "logo": "/logos/adkal.svg",
-        "bgImg": "/backgrounds/adkalbaji.png"
-
-
+        "bgImg": "/backgrounds/adkalbaji.png",
+        "category": "game"
     },
     {
         "id": "retpoc",
@@ -15,7 +14,8 @@
         "description": "Dodge paper airplanes as a copter!",
         "link": "https://damekstudios.itch.io/retpoc",
         "logo": "/logos/retpoc.svg",
-        "bgImg": "/backgrounds/retpoc.png"
+        "bgImg": "/backgrounds/retpoc.png",
+        "category": "game"
     },
     {
         "id": "timedle",
@@ -23,7 +23,8 @@
         "description": "Guess the location based on local time!",
         "link": "https://damek.net/timedle",
         "logo": "/logos/timedle.svg",
-        "bgImg": "/backgrounds/timedle.png"
+        "bgImg": "/backgrounds/timedle.png",
+        "category": "game"
     },
     {
         "id": "blam",
@@ -31,7 +32,8 @@
         "description": "Allocate NPR 2.00 Trillion wisely... or not!",
         "link": "https://play.damekstudios.com/budget-like-a-minister",
         "logo": "/logos/blm.svg",
-        "bgImg": "/backgrounds/blam.png"
+        "bgImg": "/backgrounds/blam.png",
+        "category": "game"
     },
     {
         "id": "end2start",
@@ -39,7 +41,8 @@
         "description": "Chain words by their last letter to get points!",
         "link": "https://damekstudios.itch.io/end2start",
         "logo": "/logos/end2start.svg",
-        "bgImg": "/backgrounds/endstart.png"
+        "bgImg": "/backgrounds/endstart.png",
+        "category": "game"
     },
     {
         "id": "jhandiburja",
@@ -47,6 +50,7 @@
         "description": "Test your luck in Jhandi Burja",
         "link": "https://damekstudios.itch.io/jhandi-burja",
         "logo": "/logos/jhandiburja.svg",
-        "bgImg": "/backgrounds/jhandiburja.png"
+        "bgImg": "/backgrounds/jhandiburja.png",
+        "category": "game"
     }
 ]
