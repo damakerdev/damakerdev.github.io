@@ -32,6 +32,8 @@ export default function GameGrid({ games }: { games: GameData[]}){
     const [active, setActive]=useState<Filter>("all");
     const visibleGames = active==="all"?games: games.filter((game)=>game.category===active);
 
+    const emptyLabel = active==="game"?"No games yet, coming soon!":active==="simulation"?"No simulations yet, coming soon!":"Nothing here yet, coming soon!";
+
     return (
         <>
             <div className="filters" role="tablist" aria-label="Filter projects">
@@ -49,11 +51,18 @@ export default function GameGrid({ games }: { games: GameData[]}){
                 ))}
             </div>
 
-            <div className="container">
-                {visibleGames.map((game)=>(
-                    <GameCard key={game.id} game={game} />
-                ))}
-            </div>
+            {visibleGames.length===0?(
+                <div className="empty-state" role="status">
+                    <p className="empty-text">{emptyLabel}</p>
+                </div>
+            ):(
+                <div className="container">
+                    {visibleGames.map((game)=>(
+                        <GameCard key={game.id} game={game} />
+                    ))}
+                </div>
+            )}
+            
         </>
     );
 }
