@@ -46,8 +46,8 @@ p {
 }
 
 .card {
-    --card-bg: #ff4949;
-    --card-bg-hover: #d22929;
+    --card-bg: #ffffff;
+    --card-bg-hover: #ffffff;
     --card-text: #ffffff;
     --card-glow: rgba(24,3,3,0.3);
     --card-overlay: linear-gradient(180deg, rgba(0,0,0,0.1) 60%, rgba(0,0,0,0.65) 100%);
