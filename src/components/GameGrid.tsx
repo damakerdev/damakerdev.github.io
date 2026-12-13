@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Clock, FlaskConical, Gamepad2} from "lucide-react";
 import GameCard from "./GameCard";
 
 type Filter = "all" | "game" | "simulation";
@@ -34,6 +35,8 @@ export default function GameGrid({ games }: { games: GameData[]}){
 
     const emptyLabel = active==="game"?"No games yet, coming soon!":active==="simulation"?"No simulations yet, coming soon!":"Nothing here yet, coming soon!";
 
+    const EmptyIcon = active==="game"?Gamepad2: active==="simulation"?FlaskConical:Clock;
+
     return (
         <>
             <div className="filters" role="tablist" aria-label="Filter projects">
@@ -53,6 +56,12 @@ export default function GameGrid({ games }: { games: GameData[]}){
 
             {visibleGames.length===0?(
                 <div className="empty-state" role="status">
+                    <EmptyIcon
+                        className="empty-icon"
+                        size={36}
+                        strokeWidth={1.5}
+                        aria-hidden="true"
+                    />
                     <p className="empty-text">{emptyLabel}</p>
                 </div>
             ):(
