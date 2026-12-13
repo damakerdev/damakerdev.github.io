@@ -3,31 +3,50 @@
         "id": "adkal",
         "title": "AdkalBaji",
         "description": "Word guessing and charades party game!",
-        "link": "https://damekstudios.com/download-adkalbaji"
-    },
-    {
-        "id": "timedle",
-        "title": "Timedle",
-        "description": "Guess the location based on local time!",
-        "link": "https://damek.net/timedle"
+        "link": "https://damekstudios.com/download-adkalbaji",
+        "logo": "/logos/adkal.svg",
+        "bgImg": "/backgrounds/adkalbaji.png"
+
+
     },
     {
         "id": "retpoc",
         "title": "Retpoc",
         "description": "Dodge paper airplanes as a copterrr!",
         "link": "https://damekstudios.itch.io/retpoc",
-        "logo": "/logos/retpoc.svg"
+        "logo": "/logos/retpoc.svg",
+        "bgImg": "/backgrounds/retpoc.png"
+    },
+    {
+        "id": "timedle",
+        "title": "Timedle",
+        "description": "Guess the location based on local time!",
+        "link": "https://damek.net/timedle",
+        "logo": "/logos/timedle.svg",
+        "bgImg": "/backgrounds/timedle.png"
+    },
+    {
+        "id": "blam",
+        "title": "Budget Like A Minister",
+        "description": "Allocate NPR 2.00 Trillion wisely... or not!",
+        "link": "https://play.damekstudios.com/budget-like-a-minister",
+        "logo": "/logos/blm.svg",
+        "bgImg": "/backgrounds/blam.png"
     },
     {
         "id": "end2start",
         "title": "End2Start",
         "description": "Chain words by their last letter to get points!",
-        "link": "https://damekstudios.itch.io/end2start"
+        "link": "https://damekstudios.itch.io/end2start",
+        "logo": "/logos/end2start.svg",
+        "bgImg": "/backgrounds/endstart.png"
     },
     {
         "id": "jhandiburja",
         "title": "Jhandi Burja",
         "description": "Test your luck in Jhandi Burja",
-        "link": "https://damekstudios.itch.io/jhandi-burja"
+        "link": "https://damekstudios.itch.io/jhandi-burja",
+        "logo": "/logos/jhandiburja.svg",
+        "bgImg": "/backgrounds/jhandiburja.png"
     }
 ]

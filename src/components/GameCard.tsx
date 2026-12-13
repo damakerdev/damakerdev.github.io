@@ -90,7 +90,7 @@ export default function GameCard({ game }: GameCardProps){
             onMouseMove={rotateWithMouse} 
             onMouseLeave={resetTilt}
         >
-            <div>
+            <div className="card-top">
                 {game.logo ? (
                     <img src={game.logo} alt={game.title} className="card-logo"/>
                 ) : (
@@ -98,8 +98,8 @@ export default function GameCard({ game }: GameCardProps){
                 )}
             </div>
         
-            <div>
-        	    <p>{game.description}</p>
+            <div className="card-bottom">
+        	    <p className="card-desc">{game.description}</p>
             </div>
         </a>
     )
