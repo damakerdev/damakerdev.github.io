@@ -6,6 +6,12 @@ import Footer from '../components/Footer';
 import GameGrid from '../components/GameGrid';
 import { Font } from 'astro:assets';
 import games from '../content/games.json';
+
+const siteurl = 'https://damek.net';
+const pageTitle = 'damek.net | games and simulations';
+const pageDescription = 'Interactive simulations and fun web experiences built by damek.net';
+const ogImg = `${siteurl}/images/og.png`;
+
 ---
 
 <html lang="en">
@@ -15,7 +21,27 @@ import games from '../content/games.json';
 		<link rel="icon" href="/images/favicon.ico" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="generator" content={Astro.generator} />
-		<title>damek.net</title>
+		<title>{pageTitle}</title>
+		<meta name="description" content={pageDescription}>
+		<link rel="canonical" href={`${siteurl}`}>
+		<meta name="theme-color" content="#ff4949"/>
+
+		<meta property="og:type" content="website"/>
+		<meta property="og:site_name" content="damek.net"/>
+		<meta property="og:url" content={`${siteurl}`}/>
+		<meta property="og:title" content={pageTitle}/>
+		<meta property="og:description" content={pageDescription}/>
+		<meta property="og:image" content={ogImg}/>
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="damek.net - games, simulations and experiences" />
+
+		<meta name="twitter:card" content="summary-large_image"/>
+		<meta name="twitter:title" content={pageTitle}/>
+		<meta name="twitter:description" content={pageDescription}/>
+		<meta name="twitter:image" content={ogImg}/>
+		
 		<Font cssVariable="--font-inter" />
 	</head>
 	<body>
@@ -30,7 +56,7 @@ import games from '../content/games.json';
 						<GameCard client:load game={game} />
 				))
 			}
-		</div> -->
+		</div> -->~
 		<GameGrid client:load games={games}/>
 		<Footer />
 	</body>
