@@ -5,7 +5,9 @@ damek.net is my home on the web for all games, simulations and experiments that 
 ## tech stack
 
 framework: astro
+
 the projects in the cards are loaded from `src/content/games.json`.
+
 the website has been deployed on github pages using github actions, with cloudflare dns.
 
 ## experience
